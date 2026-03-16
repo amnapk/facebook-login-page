@@ -221,7 +221,9 @@ input:focus::placeholder {
   padding: 20px;
   width: 100%;
 }
-
+.contact-sec input{
+  margin-bottom: 0px;
+}
 .dob-grp {
   display: flex;
   gap: 10px;
