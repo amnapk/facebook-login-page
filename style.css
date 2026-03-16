@@ -1,0 +1,308 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.info-section,
+.form-section {
+  height: 100vh;
+}
+
+.info-section {
+  border: 1px solid #c7c5c5;
+  padding: 40px 30px;
+  border-left: none;
+  border-top: none;
+  position: relative;
+}
+
+.form-section {
+  border: 1px solid rgb(199, 197, 197);
+  padding: 40px 30px;
+  border-right: none;
+  border-top: none;
+}
+
+.signin-img img {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  top: -80px;
+  left: 40px;
+}
+
+.info-section p {
+  position: absolute;
+  width: 250px;
+  bottom: 50px;
+  font-weight: 800;
+  font-size: 50px;
+  line-height: 1.2;
+  left: 15px;
+}
+
+.info-section span {
+  color: blue;
+}
+
+.form-section p {
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 100px;
+  margin-bottom: 20px;
+}
+
+.form-section input {
+  width: 90%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  border: 1px solid #c7c5c5;
+}
+
+.form-section button {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 30px;
+  border: 1px solid #c7c5c5;
+}
+
+.form-section .login-btn {
+  background-color: blue;
+  color: white;
+}
+
+.form-section .login-btn:hover {
+  background-color: rgb(56, 56, 187);
+}
+
+.form-section .forget-btn {
+  color: black;
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 45px;
+  border: none;
+  background-color: transparent;
+}
+
+.form-section .forget-btn:hover {
+  background-color: #ebe3e3;
+}
+
+.form-section .newAccount-btn {
+  border-color: blue;
+  color: blue;
+  background-color: white;
+}
+
+.form-section .newAccount-btn:hover {
+  background-color: #f7f0f0;
+}
+
+.form-section img {
+  margin-bottom: 72px;
+}
+
+@media (max-width:768px) {
+  .info-section {
+    height: auto;
+  }
+
+  .info-section .signin-img {
+    display: none;
+  }
+
+  .info-section .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .info-section p {
+    display: none;
+  }
+
+  .info-section {
+    border: none;
+  }
+
+  .form-section {
+    border-right: none;
+    border-top: 1px solid rgb(199, 197, 197);
+    border-bottom: 1px solid rgb(199, 197, 197);
+    border-left: none;
+  }
+
+  .form-section {
+    /* font-size: 12px; */
+    padding: 0 50px;
+  }
+
+  .footer-sec .container-fluid {
+    padding: 30px 15px;
+  }
+}
+
+/* signup page css */
+input {
+  border: 1px solid #c7c5c5;
+}
+
+input:hover,
+.select-box:hover {
+  border-color: black;
+}
+
+input:focus,
+.select-box:focus {
+  border-color: rgb(39, 39, 247);
+  outline: none;
+}
+
+input:focus::placeholder {
+  color: rgb(39, 39, 247);
+}
+
+.signup-container {
+  max-width: 600px;
+  padding: 20px;
+  margin: auto;
+}
+
+.back-btn button {
+  border: none;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+.back-btn i {
+  font-size: 16px;
+  color: grey;
+}
+
+.signup-title {
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 550;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.signup-desc {
+  margin-bottom: 10px;
+}
+
+.signup-container label {
+  font-weight: 600;
+}
+
+.signup-container p {
+  font-size: 16px;
+}
+
+.name-grp {
+  display: flex;
+  gap: 10px;
+  /* width:50%; */
+}
+
+.names {
+  flex: 1;
+}
+
+.names input,
+.contact-sec input {
+  margin-top: 10px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+}
+
+.dob-grp {
+  display: flex;
+  gap: 10px;
+}
+
+.dob-grp select {
+  flex: 1;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 1px solid #c7c5c5;
+}
+
+.gender-sec select,
+.password-sec {
+  width: 100%;
+  padding: 20px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  border: 1px solid #c7c5c5;
+}
+
+.signup-container a {
+  text-decoration: none;
+  color: rgb(39, 39, 247);
+  font-weight: 20;
+}
+
+.signup-container a:hover {
+  text-decoration: underline;
+}
+
+.submit-btn,
+.signup-btn button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  border: 1px solid #c7c5c5;
+}
+
+.submit-btn {
+  background-color: blue;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: rgb(56, 56, 187);
+}
+
+.signup-btn button {
+  margin-top: 5px;
+  border: 1px solid #c7c5c5;
+  background-color: white;
+  color: black;
+}
+
+.signup-btn:hover {
+  background-color: #dbd7d7;
+}
+
+.footer-sec .container {
+  padding: 30px;
+}
+
+/* .footer-sec .container-fluid {
+  padding: 30px 120px;
+} */
+
+.footer-sec a {
+  text-decoration: none;
+  color: rgb(150, 146, 146);
+  margin-right: 8px;
+  line-height: 2;
+}
+
+.footer-sec p {
+  color: rgb(150, 146, 146);
+}
