@@ -7,7 +7,7 @@
 
 .info-section,
 .form-section {
-  height: 141.3vh;
+  height: 130vh;
 }
 
 .info-section {
@@ -20,9 +20,10 @@
 
 .form-section {
   border: 1px solid rgb(199, 197, 197);
-  padding: 40px 30px;
+  padding: 80px 30px;
   border-right: none;
   border-top: none;
+
 }
 
 .signin-img img {
@@ -103,9 +104,9 @@
   background-color: #f7f0f0;
 }
 
-.form-section img {
+/* .form-section img {
   margin-bottom: 72px;
-}
+} */
 
 @media (max-width:768px) {
   .info-section {
