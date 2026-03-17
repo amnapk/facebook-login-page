@@ -30,7 +30,7 @@
   position: relative;
   width: 100%;
   max-width: 550px;
-  height: auto;
+  /* height: auto; */
   top: -80px;
   left: 40px;
 }
@@ -108,45 +108,6 @@
   margin-bottom: 72px;
 } */
 
-@media (max-width:768px) {
-  .info-section {
-    height: auto;
-  }
-
-  .info-section .signin-img {
-    display: none;
-  }
-
-  .info-section .logo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .info-section p {
-    display: none;
-  }
-
-  .info-section {
-    border: none;
-  }
-
-  .form-section {
-    border-right: none;
-    border-top: 1px solid rgb(199, 197, 197);
-    border-bottom: 1px solid rgb(199, 197, 197);
-    border-left: none;
-  }
-
-  .form-section {
-    /* font-size: 12px; */
-    padding: 0 50px;
-  }
-  
-  .signup-footer .container {
-    padding: 30px 0px;
-  }
-}
 
 /* signup page css */
 input {
@@ -300,9 +261,8 @@ input:focus::placeholder {
 .footer-sec .container {
   padding: 30px;
 }
-
-.signup-footer .container{
-  padding: 30px 120px;
+.signup-footer{
+  padding: 0px 120px;
 }
 
 .footer-sec a {
@@ -315,3 +275,45 @@ input:focus::placeholder {
 .footer-sec p {
   color: rgb(150, 146, 146);
 }
+
+@media (max-width:768px) {
+  .info-section {
+    height: auto;
+  }
+
+  .info-section .signin-img {
+    display: none;
+  }
+
+  .info-section .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .info-section p {
+    display: none;
+  }
+
+  .info-section {
+    border: none;
+  }
+
+  .form-section {
+    border-right: none;
+    border-top: 1px solid rgb(199, 197, 197);
+    border-bottom: 1px solid rgb(199, 197, 197);
+    border-left: none;
+  }
+
+  .form-section {
+    /* font-size: 12px; */
+    padding: 0 50px;
+  }
+
+ .signup-footer {
+    padding: 0 20px;
+  }
+  
+}
+
